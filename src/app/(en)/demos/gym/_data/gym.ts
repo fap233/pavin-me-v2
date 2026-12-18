@@ -208,7 +208,7 @@ export const COACHES: Coach[] = [
 		],
 		years: 11,
 		photo:
-			"https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=600&q=80",
+			"/demos/fotos/photo-1567013127542-490d757e51fc-800.webp",
 	},
 	{
 		id: "camila-arruda",
@@ -223,7 +223,7 @@ export const COACHES: Coach[] = [
 		],
 		years: 9,
 		photo:
-			"https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80",
+			"/demos/fotos/photo-1594381898411-846e7d193883-800.webp",
 	},
 	{
 		id: "diego-sampaio",
@@ -238,7 +238,7 @@ export const COACHES: Coach[] = [
 		],
 		years: 14,
 		photo:
-			"https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?auto=format&fit=crop&w=600&q=80",
+			"/demos/fotos/photo-1583473848882-f9a5bc7fd2ee-800.webp",
 	},
 	{
 		id: "juliana-menezes",
@@ -253,7 +253,7 @@ export const COACHES: Coach[] = [
 		],
 		years: 8,
 		photo:
-			"https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=600&q=80",
+			"/demos/fotos/photo-1541534741688-6078c6bfb5c5-800.webp",
 	},
 	{
 		id: "marcos-tavares",
@@ -268,7 +268,7 @@ export const COACHES: Coach[] = [
 		],
 		years: 16,
 		photo:
-			"https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80",
+			"/demos/fotos/photo-1517838277536-f5f99be501cd-800.webp",
 	},
 	{
 		id: "beatriz-nakamura",
@@ -283,7 +283,7 @@ export const COACHES: Coach[] = [
 		],
 		years: 7,
 		photo:
-			"https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80",
+			"/demos/fotos/photo-1544005313-94ddf0286df2-800.webp",
 	},
 ];
 
@@ -334,7 +334,7 @@ export const PROGRAMS: Program[] = [
 		level: "Todos os níveis (escalável)",
 		coachId: "rafael-drumond",
 		photo:
-			"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1517836357463-d25dfeac3438-1280.webp",
 		highlights: [
 			"WOD novo todos os dias, escrito no quadro às 5h",
 			"Levantamento olímpico com barra e técnica supervisionada",
@@ -367,7 +367,7 @@ export const PROGRAMS: Program[] = [
 		level: "Iniciante a avançado",
 		coachId: "camila-arruda",
 		photo:
-			"https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1581009146145-b5ef050c2e1e-1280.webp",
 		highlights: [
 			"Periodização individual revisada a cada 8 semanas",
 			"6 racks de agachamento e 4 plataformas de levantamento",
@@ -400,7 +400,7 @@ export const PROGRAMS: Program[] = [
 		level: "Todos os níveis",
 		coachId: "juliana-menezes",
 		photo:
-			"https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1599058945522-28d584b6f0ff-1280.webp",
 		highlights: [
 			"Zonas de FC projetadas ao vivo no telão da sala",
 			"20 esteiras, 12 bikes e 6 remos Concept2",
@@ -432,7 +432,7 @@ export const PROGRAMS: Program[] = [
 		level: "Iniciante a competidor",
 		coachId: "diego-sampaio",
 		photo:
-			"https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1571019614242-c5c5dee9f50b-1280.webp",
 		highlights: [
 			"Ringue oficial de 6x6 m e 10 sacos pesados",
 			"Sparring supervisionado às sextas (com liberação)",
@@ -496,7 +496,7 @@ export const UNITS: Unit[] = [
 		],
 		programs: ["crossfit", "musculacao", "cardio", "boxe"],
 		photo:
-			"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1534438327276-14e5300c3a48-1280.webp",
 	},
 	{
 		id: "moema",
@@ -519,7 +519,7 @@ export const UNITS: Unit[] = [
 		],
 		programs: ["musculacao", "cardio", "boxe"],
 		photo:
-			"https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1534258936925-c58bed479fcb-1280.webp",
 	},
 	{
 		id: "santo-andre",
@@ -541,7 +541,7 @@ export const UNITS: Unit[] = [
 		],
 		programs: ["crossfit", "musculacao", "cardio"],
 		photo:
-			"https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=80",
+			"/demos/fotos/photo-1540497077202-7c8a3999166f-1280.webp",
 	},
 ];
 

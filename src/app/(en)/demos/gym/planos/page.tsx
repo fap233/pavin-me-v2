@@ -29,7 +29,7 @@ export default function PlanosPage() {
 					</>
 				}
 				description="Sem taxa de adesão, sem fidelidade e sem letra miúda. Você paga por mês ou fecha 12 meses e ganha 2 de graça."
-				photo="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80"
+				photo="/demos/fotos/photo-1534438327276-14e5300c3a48-1920.webp"
 			/>
 
 			<section className="py-20 px-6 bg-neutral-900">

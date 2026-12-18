@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { unsplash } from "../_data/properties";
+import { fotoUrl } from "../_data/properties";
 import { EYEBROW, LINK_CTA, BTN_SOLIDO, Regua, cx } from "../_components/ui";
 
 export const metadata: Metadata = {
@@ -61,8 +61,10 @@ export default function PrivateOfficePage() {
 			    por cima da foto escura. */}
 			<section className="relative h-[70vh] md:h-[85vh] w-full overflow-hidden bg-stone-900">
 				<img
-					src={unsplash("photo-1600607687939-ce8a6c25118c", 2000)}
+					src={fotoUrl("photo-1600607687939-ce8a6c25118c", 2000)}
 					alt="Salão de um imóvel atendido pelo Private Office"
+					fetchPriority="high"
+					decoding="async"
 					className="w-full h-full object-cover opacity-80"
 				/>
 				<div className="absolute inset-0 bg-black/40" />

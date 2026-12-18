@@ -6,6 +6,8 @@
  * R$ 9,8 mi – R$ 58 mi; aluguel mensal para as unidades que aceitam locação.
  */
 
+import { demoFoto } from "@/lib/demo-fotos";
+
 export type Tipo = "cobertura" | "mansao" | "casa" | "apartamento" | "ilha";
 export type Operacao = "comprar" | "alugar";
 
@@ -142,8 +144,9 @@ export function normalizar(s: string): string {
 		.trim();
 }
 
-export function unsplash(id: string, w: number): string {
-	return `https://images.unsplash.com/${id}?ixlib=rb-4.0.3&auto=format&fit=crop&w=${w}&q=80`;
+/** Foto local (public/demos/fotos), na menor largura gerada que cobre `w`. */
+export function fotoUrl(id: string, w: number): string {
+	return demoFoto(id, w);
 }
 
 export function endereco(p: Property): string {
@@ -188,7 +191,9 @@ export const PROPERTIES: Property[] = [
 			"Automação integral KNX",
 		],
 		fotos: [
-			"photo-1600596542815-27b88e39e140",
+			// A capa original (photo-1600596542815) saiu do ar no Unsplash e a
+			// Glass House ficava sem foto. Capa agora: photo-1600047509807.
+			"photo-1600047509807-ba8f99d2cdde",
 			"photo-1600607687939-ce8a6c25118c",
 			"photo-1600566753086-00f18fb6b3ea",
 			"photo-1600210492486-724fe5c67fb0",

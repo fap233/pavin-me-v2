@@ -5,7 +5,7 @@ import { MapPin, Bed, Bath, Square, Bookmark } from "lucide-react";
 import {
 	areaFmt,
 	precoBRL,
-	unsplash,
+	fotoUrl,
 	type Operacao,
 	type Property,
 } from "../_data/properties";
@@ -32,7 +32,7 @@ export function PropertyCard({
 		<article className={cx("group relative", className)}>
 			<div className="relative overflow-hidden aspect-[4/3] mb-6 bg-stone-100">
 				<img
-					src={unsplash(imovel.fotos[0], 1200)}
+					src={fotoUrl(imovel.fotos[0], 1200)}
 					alt={imovel.titulo}
 					loading="lazy"
 					className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

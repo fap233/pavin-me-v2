@@ -1,0 +1,57 @@
+# Origem das fotos das demos
+
+Todas vem do Unsplash (https://unsplash.com/photos/<id>), licenca Unsplash
+(uso livre, comercial inclusive, sem atribuicao obrigatoria; https://unsplash.com/license).
+Baixadas em 18/12/2026 e convertidas para webp em 4 larguras por
+scripts/otimizar-fotos-demos.mjs (arquivo <id>-<largura>.webp).
+A id e o trecho "photo-NNNNNNNNNN-xxxxxxxxxxxx" do endereco original
+(images.unsplash.com/<id>). Ids em uso:
+
+- photo-1439066615861-d1af74d74000
+- photo-1461023058943-07fcbe16d735
+- photo-1481070555726-e2fe8357725c
+- photo-1486427944299-d1955d23e34d
+- photo-1495474472287-4d71bcdd2085
+- photo-1499636136210-6f4ee915583e
+- photo-1502005229762-cf1b2da7c5d6
+- photo-1507525428034-b723cf961d3e
+- photo-1509365465985-25d11c17e812
+- photo-1509440159596-0249088772ff
+- photo-1512917774080-9991f1c4c750
+- photo-1517433670267-08bbd4be890f
+- photo-1517578239113-b03992dcdd25
+- photo-1517836357463-d25dfeac3438
+- photo-1517838277536-f5f99be501cd
+- photo-1518780664697-55e3ad937233
+- photo-1525351484163-7529414344d8
+- photo-1528735602780-2552fd46c7af
+- photo-1534258936925-c58bed479fcb
+- photo-1534438327276-14e5300c3a48
+- photo-1534620808146-d33bb39128b2
+- photo-1534778101976-62847782c213
+- photo-1540497077202-7c8a3999166f
+- photo-1541534741688-6078c6bfb5c5
+- photo-1544005313-94ddf0286df2
+- photo-1544551763-46a013bb70d5
+- photo-1549931319-a545dcf3bc73
+- photo-1550507992-eb63ffee0847
+- photo-1555507036-ab1f4038808a
+- photo-1560448204-e02f11c3d0e2
+- photo-1564013799919-ab600027ffc6
+- photo-1567013127542-490d757e51fc
+- photo-1568254183919-78a4f43a2877
+- photo-1570129477492-45c003edd2be
+- photo-1571019614242-c5c5dee9f50b
+- photo-1572442388796-11668a67e53d
+- photo-1581009146145-b5ef050c2e1e
+- photo-1583473848882-f9a5bc7fd2ee
+- photo-1589367920969-ab8e050bbb04
+- photo-1594381898411-846e7d193883
+- photo-1599058945522-28d584b6f0ff
+- photo-1600047509807-ba8f99d2cdde
+- photo-1600210492486-724fe5c67fb0
+- photo-1600566753086-00f18fb6b3ea
+- photo-1600585152220-90363fe7e115
+- photo-1600585154340-be6161a56a0c
+- photo-1600607687939-ce8a6c25118c
+- photo-1613490493576-7fde63acd811

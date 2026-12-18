@@ -18,7 +18,7 @@ import {
 	areaFmt,
 	precoBRL,
 	relacionados,
-	unsplash,
+	fotoUrl,
 	type Property,
 } from "../../_data/properties";
 import { PropertyCard } from "../../_components/property-card";
@@ -69,9 +69,12 @@ export function ImovelClient({ imovel }: { imovel: Property }) {
 				{imovel.fotos.map((f, i) => (
 					<img
 						key={f + i}
-						src={unsplash(f, 2000)}
+						src={fotoUrl(f, 2000)}
 						alt={`${imovel.titulo} — imagem ${i + 1} de ${total}`}
 						aria-hidden={i !== foto}
+						loading={i === 0 ? "eager" : "lazy"}
+						fetchPriority={i === 0 ? "high" : "auto"}
+						decoding="async"
 						className={cx(
 							"absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-out",
 							i === foto ? "opacity-100" : "opacity-0",
@@ -123,8 +126,10 @@ export function ImovelClient({ imovel }: { imovel: Property }) {
 								)}
 							>
 								<img
-									src={unsplash(f, 240)}
+									src={fotoUrl(f, 240)}
 									alt=""
+									loading="lazy"
+									decoding="async"
 									className="w-full h-full object-cover"
 								/>
 							</button>

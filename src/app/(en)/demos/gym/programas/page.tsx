@@ -15,7 +15,7 @@ export default function ProgramasPage() {
 					</>
 				}
 				description="Cada modalidade tem coach responsável, grade fixa de aulas e turma com tamanho limitado. Clique em qualquer uma pra ver a grade da semana e reservar sua vaga."
-				photo="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80"
+				photo="/demos/fotos/photo-1517836357463-d25dfeac3438-1920.webp"
 			/>
 
 			<section className="py-20 px-6 bg-neutral-900">

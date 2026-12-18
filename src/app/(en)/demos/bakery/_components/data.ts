@@ -6,6 +6,8 @@
  * páginas. Nada aqui bate em rede: é tudo estático, client-side.
  */
 
+import { demoFoto } from "@/lib/demo-fotos";
+
 export const CATEGORIES = ["Pães", "Doces", "Café", "Sanduíches"] as const;
 
 export type Category = (typeof CATEGORIES)[number];
@@ -22,8 +24,7 @@ export type Product = {
 	tag?: string;
 };
 
-const u = (id: string, w = 600) =>
-	`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
+const u = (id: string, w = 600) => demoFoto(id, w);
 
 export const PRODUCTS: Product[] = [
 	// — Pães —
