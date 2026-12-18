@@ -18,7 +18,7 @@ export default function DocsLayout({
 						</span>
 						API v2 · updated today
 					</div>
-					<h1 className="text-4xl md:text-5xl font-bold tracking-tight">
+					<h1 className="text-4xl md:text-5xl font-semibold tracking-tight">
 						Docu<span className="text-purple-500">mentation</span>
 					</h1>
 				</div>

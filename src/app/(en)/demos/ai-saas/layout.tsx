@@ -23,7 +23,7 @@ export default function AiSaasLayout({
 	children: React.ReactNode;
 }) {
 	return (
-		<div className="min-h-screen bg-slate-950 text-white font-sans selection:bg-purple-500 selection:text-white">
+		<div className="min-h-screen overflow-x-clip bg-slate-950 text-white font-sans selection:bg-purple-500 selection:text-white">
 			<Nav />
 			<main>{children}</main>
 			<Footer />

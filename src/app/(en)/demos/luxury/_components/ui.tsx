@@ -7,7 +7,7 @@
  */
 
 /** Micro-caps dos links de nav / botões de texto. */
-export const MICRO = "text-xs font-bold tracking-[0.2em] uppercase";
+export const MICRO = "text-xs font-semibold tracking-[0.2em] uppercase";
 
 /** Sobretítulo de seção (o "Seleção Curada" da home). */
 export const EYEBROW =
@@ -45,9 +45,9 @@ export function Regua({ className = "" }: { className?: string }) {
 }
 
 /**
- * Cabeçalho das páginas internas. O nav é fixo (h-24) e usa
- * mix-blend-difference, então o topo precisa ser claro e com folga suficiente
- * para o texto invertido não encostar no conteúdo.
+ * Cabeçalho das páginas internas. O nav é fixo (h-24) e tem
+ * texto escuro sobre fundo claro, então o topo precisa ser claro e com folga suficiente
+ * para o texto não encostar no conteúdo.
  */
 export function PageHeader({
 	eyebrow,

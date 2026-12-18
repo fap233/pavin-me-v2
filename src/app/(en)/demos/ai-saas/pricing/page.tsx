@@ -116,7 +116,7 @@ export default function PricingPage() {
 						Save 20% with annual billing
 					</div>
 
-					<h1 className="text-5xl md:text-6xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
+					<h1 className="text-5xl md:text-6xl font-semibold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
 						Pricing that scales{" "}
 						<span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
 							with your agents
@@ -232,7 +232,7 @@ export default function PricingPage() {
 				className="py-20 px-6 bg-slate-900/50 border-y border-white/5 scroll-mt-24"
 			>
 				<div className="max-w-5xl mx-auto">
-					<h2 className="text-3xl font-bold tracking-tight mb-2 text-center">
+					<h2 className="text-3xl font-semibold tracking-tight mb-2 text-center">
 						Compare every plan
 					</h2>
 					<p className="text-slate-400 text-center mb-10">
@@ -291,7 +291,7 @@ export default function PricingPage() {
 			{/* FAQ */}
 			<section id="faq" className="py-20 px-6 scroll-mt-24">
 				<div className="max-w-3xl mx-auto">
-					<h2 className="text-3xl font-bold tracking-tight mb-10 text-center">
+					<h2 className="text-3xl font-semibold tracking-tight mb-10 text-center">
 						Frequently asked questions
 					</h2>
 

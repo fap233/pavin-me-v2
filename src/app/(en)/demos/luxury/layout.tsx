@@ -21,7 +21,7 @@ export default function LuxuryLayout({
 }) {
 	return (
 		<LuxuryProvider>
-			<div className="min-h-screen bg-white text-stone-900 font-sans selection:bg-stone-200">
+			<div className="min-h-screen overflow-x-clip bg-white text-stone-900 font-sans selection:bg-stone-200">
 				<LuxuryNav />
 				{children}
 				<LuxuryFooter />

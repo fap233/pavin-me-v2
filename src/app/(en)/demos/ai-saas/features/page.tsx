@@ -136,7 +136,7 @@ export default function FeaturesPage() {
 						Everything in NEXUS V2.0
 					</div>
 
-					<h1 className="text-5xl md:text-6xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
+					<h1 className="text-5xl md:text-6xl font-semibold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
 						A runtime, not a{" "}
 						<span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
 							chat box
@@ -178,7 +178,7 @@ export default function FeaturesPage() {
 
 					<div className="grid md:grid-cols-2 gap-8 items-center p-6 md:p-10 rounded-2xl bg-white/5 border border-white/5">
 						<div>
-							<h2 className="text-2xl md:text-3xl font-bold tracking-tight mb-4">
+							<h2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">
 								{active.title}
 							</h2>
 							<p className="text-slate-400 leading-relaxed mb-6">
@@ -220,7 +220,7 @@ export default function FeaturesPage() {
 			{/* Grid */}
 			<section className="py-20 px-6 bg-slate-900/50 border-y border-white/5">
 				<div className="max-w-7xl mx-auto">
-					<h2 className="text-3xl font-bold tracking-tight mb-10 text-center">
+					<h2 className="text-3xl font-semibold tracking-tight mb-10 text-center">
 						Built for production, not for the demo
 					</h2>
 
@@ -249,7 +249,7 @@ export default function FeaturesPage() {
 				<div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-pink-600/10 rounded-full blur-[100px] -z-10" />
 
 				<div className="max-w-3xl mx-auto text-center">
-					<h2 className="text-4xl font-bold tracking-tight mb-4">
+					<h2 className="text-4xl font-semibold tracking-tight mb-4">
 						See it run before you write any code
 					</h2>
 					<p className="text-slate-400 mb-8">

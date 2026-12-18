@@ -36,7 +36,7 @@ export default function GymNav() {
 					IRON<span className="text-yellow-500">FORGE</span>
 				</Link>
 
-				<div className="hidden md:flex gap-8 font-bold text-sm uppercase tracking-widest text-neutral-400">
+				<div className="hidden lg:flex gap-8 font-bold text-sm uppercase tracking-widest text-neutral-400">
 					{LINKS.map((link) => (
 						<Link
 							key={link.href}
@@ -66,7 +66,7 @@ export default function GymNav() {
 						aria-label={open ? "Fechar menu" : "Abrir menu"}
 						aria-expanded={open}
 						onClick={() => setOpen((v) => !v)}
-						className="md:hidden text-white hover:text-yellow-500 transition-colors"
+						className="lg:hidden text-white hover:text-yellow-500 transition-colors"
 					>
 						{open ? <X size={28} /> : <Menu size={28} />}
 					</button>
@@ -75,7 +75,7 @@ export default function GymNav() {
 
 			{/* Menu mobile */}
 			{open ? (
-				<div className="md:hidden border-t border-white/10 bg-black">
+				<div className="lg:hidden max-h-[calc(100svh-5rem)] overflow-y-auto border-t border-white/10 bg-black">
 					<div className="px-6 py-4 flex flex-col">
 						{LINKS.map((link) => (
 							<Link

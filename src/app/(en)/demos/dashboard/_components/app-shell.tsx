@@ -154,7 +154,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 			</aside>
 
 			{/* Conteúdo principal (offset da sidebar no desktop) */}
-			<main className="flex min-h-screen flex-1 flex-col md:ml-64">
+			<main className="flex min-h-screen min-w-0 flex-1 flex-col md:ml-64">
 				<header className="sticky top-0 z-20 flex h-16 items-center justify-between gap-4 border-b border-slate-200 bg-white px-4 sm:px-6">
 					<div className="flex flex-1 items-center gap-3">
 						<button

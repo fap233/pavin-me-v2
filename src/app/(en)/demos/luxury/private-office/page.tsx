@@ -57,7 +57,7 @@ const PASSOS = [
 export default function PrivateOfficePage() {
 	return (
 		<main>
-			{/* Abertura em imagem cheia — o nav (mix-blend-difference) fica branco
+			{/* Abertura em imagem cheia — o nav fica branco
 			    por cima da foto escura. */}
 			<section className="relative h-[70vh] md:h-[85vh] w-full overflow-hidden bg-stone-900">
 				<img

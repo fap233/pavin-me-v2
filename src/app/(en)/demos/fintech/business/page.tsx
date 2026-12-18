@@ -78,7 +78,7 @@ export default function BusinessPage() {
 							LUMINA BUSINESS · PJ
 						</div>
 
-						<h1 className="text-5xl font-bold tracking-tight leading-[1.1] text-slate-900">
+						<h1 className="text-5xl font-semibold tracking-tight leading-[1.1] text-slate-900">
 							A conta PJ que <br />
 							<span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
 								não atrapalha.
@@ -195,7 +195,7 @@ export default function BusinessPage() {
 			<section className="py-20 px-6 bg-white">
 				<div className="max-w-7xl mx-auto">
 					<div className="text-center max-w-2xl mx-auto mb-16">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							Feito pra quem tem empresa pra tocar
 						</h2>
 						<p className="text-slate-500">
@@ -226,7 +226,7 @@ export default function BusinessPage() {
 			<section className="py-20 px-6">
 				<div className="max-w-5xl mx-auto">
 					<div className="text-center max-w-2xl mx-auto mb-12">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							Quanto sua empresa economiza?
 						</h2>
 						<p className="text-slate-500">
@@ -313,7 +313,7 @@ export default function BusinessPage() {
 			<section id="falar-com-especialista" className="py-20 px-6 bg-white">
 				<div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
 					<div className="space-y-6">
-						<h2 className="text-3xl font-bold text-slate-900">
+						<h2 className="text-3xl font-semibold text-slate-900">
 							Fale com um especialista PJ
 						</h2>
 						<p className="text-slate-500 leading-relaxed">

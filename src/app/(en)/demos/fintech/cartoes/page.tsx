@@ -75,7 +75,7 @@ export default function CartoesPage() {
 							<CreditCard size={13} />
 							SEUS CARTÕES
 						</div>
-						<h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-[1.1] text-slate-900">
+						<h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.1] text-slate-900">
 							Um cartão que{" "}
 							<span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
 								obedece você.
@@ -118,7 +118,7 @@ export default function CartoesPage() {
 						<div className="space-y-6">
 							{/* Cor */}
 							<div className="rounded-[2rem] bg-white border border-slate-100 shadow-sm p-6 sm:p-8">
-								<h2 className="font-bold text-slate-900 mb-1">Cor do cartão</h2>
+								<h2 className="font-semibold text-slate-900 mb-1">Cor do cartão</h2>
 								<p className="text-sm text-slate-500 mb-6">
 									A troca é gratuita uma vez por ano.
 								</p>
@@ -162,7 +162,7 @@ export default function CartoesPage() {
 							<div className="rounded-[2rem] bg-white border border-slate-100 shadow-sm p-6 sm:p-8">
 								<div className="flex items-end justify-between gap-4 mb-6">
 									<div>
-										<h2 className="font-bold text-slate-900 mb-1">
+										<h2 className="font-semibold text-slate-900 mb-1">
 											Limite do cartão
 										</h2>
 										<p className="text-sm text-slate-500">
@@ -230,7 +230,7 @@ export default function CartoesPage() {
 											{blocked ? <Lock size={20} /> : <Snowflake size={20} />}
 										</div>
 										<div>
-											<h2 className="font-bold text-slate-900">
+											<h2 className="font-semibold text-slate-900">
 												{blocked ? "Cartão bloqueado" : "Bloquear cartão"}
 											</h2>
 											<p className="text-sm text-slate-500">
@@ -271,7 +271,7 @@ export default function CartoesPage() {
 				<div className="max-w-5xl mx-auto">
 					<div className="flex flex-wrap items-end justify-between gap-4 mb-10">
 						<div>
-							<h2 className="text-3xl font-bold text-slate-900 mb-2">
+							<h2 className="text-3xl font-semibold text-slate-900 mb-2">
 								Cartões virtuais
 							</h2>
 							<p className="text-slate-500">

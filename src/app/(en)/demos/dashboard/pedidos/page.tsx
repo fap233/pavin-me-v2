@@ -133,7 +133,7 @@ export default function PedidosPage() {
 		<>
 			<div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
 				<div>
-					<h1 className="text-2xl font-bold text-slate-800">Pedidos</h1>
+					<h1 className="text-2xl font-semibold text-slate-800">Pedidos</h1>
 					<p className="text-slate-500">
 						{PEDIDOS.length} pedidos registrados. Clique numa linha para ver os
 						detalhes.

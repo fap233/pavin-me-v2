@@ -24,12 +24,22 @@ export function LuxuryNav() {
 	const pathname = usePathname();
 	const { salvos, operacao } = useLuxury();
 	const [aberto, setAberto] = useState(false);
+	const [rolou, setRolou] = useState(false);
 	const fecharRef = useRef<HTMLButtonElement>(null);
 
 	// Navegou? Fecha o menu. (O clique num link não desmonta o overlay sozinho.)
 	useEffect(() => {
 		setAberto(false);
 	}, [pathname]);
+
+	// Passou do topo? O nav ganha fundo claro: sobre o conteúdo que rola, texto
+	// solto (branco ou preto) some em algum trecho da página.
+	useEffect(() => {
+		const onScroll = () => setRolou(window.scrollY > 24);
+		onScroll();
+		window.addEventListener("scroll", onScroll, { passive: true });
+		return () => window.removeEventListener("scroll", onScroll);
+	}, []);
 
 	// Esc fecha + trava o scroll do fundo enquanto o menu está aberto.
 	useEffect(() => {
@@ -50,6 +60,13 @@ export function LuxuryNav() {
 		};
 	}, [aberto]);
 
+	// Páginas que abrem com foto escura no topo: texto branco enquanto está
+	// sobre a foto. As demais abrem em fundo claro: texto escuro.
+	const comFotoNoTopo =
+		pathname === BASE ||
+		pathname.startsWith(`${BASE}/imovel`) ||
+		pathname.startsWith(`${BASE}/private-office`);
+
 	const naColecao = pathname.startsWith(`${BASE}/colecao`);
 	const ativo = {
 		comprar: naColecao && operacao === "comprar",
@@ -61,8 +78,7 @@ export function LuxuryNav() {
 	const linkNav = (isAtivo: boolean) =>
 		cx(
 			"relative transition-colors hover:text-stone-400",
-			// A régua do ativo usa `bg-current` pra sobreviver ao
-			// mix-blend-difference: ela inverte junto com o texto.
+			// A régua do ativo usa `bg-current`: acompanha a cor do texto.
 			isAtivo &&
 				"after:absolute after:-bottom-2 after:left-0 after:h-px after:w-full after:bg-current",
 		);
@@ -71,18 +87,34 @@ export function LuxuryNav() {
 
 	return (
 		<>
-			{/* Navbar — mix-blend-difference inverte o texto conforme o fundo:
-			    branco sobre a foto do hero, preto sobre as páginas claras. */}
-			<nav className="fixed w-full z-50 mix-blend-difference text-white">
+			{/* Navbar — branca sobre a foto do topo, escura nas páginas claras e,
+			    depois de rolar, com fundo claro translúcido. (O mix-blend-difference
+			    antigo virava cinza sobre fotos de tom médio: ilegível.) */}
+			<nav
+				className={cx(
+					"fixed w-full z-50 transition-[background-color,color,border-color] duration-300 border-b",
+					rolou
+						? "bg-white/90 backdrop-blur-md text-stone-900 border-stone-200"
+						: cx(
+								"border-transparent",
+								comFotoNoTopo ? "text-white" : "text-stone-900",
+							),
+				)}
+			>
 				<div className="max-w-[1800px] mx-auto px-8 h-24 flex items-center justify-between">
 					<Link
 						href={BASE}
-						className="text-2xl font-serif tracking-widest uppercase"
+						className="text-2xl font-serif tracking-widest uppercase shrink-0"
 					>
 						Aurum<span className="text-stone-400">.</span>
 					</Link>
 
-					<div className={cx("hidden md:flex gap-12", MICRO)}>
+					<div
+						className={cx(
+							"hidden lg:flex gap-8 xl:gap-12 whitespace-nowrap",
+							MICRO,
+						)}
+					>
 						<Link
 							href={`${BASE}/colecao?operacao=comprar`}
 							className={linkNav(ativo.comprar)}
@@ -134,8 +166,7 @@ export function LuxuryNav() {
 				</div>
 			</nav>
 
-			{/* Overlay de menu — IRMÃO do <nav>, nunca filho: mix-blend-difference
-			    cria um contexto de empilhamento e inverteria as cores daqui também.
+			{/* Overlay de menu — irmão do <nav>, com fundo e cores próprios.
 			    z-[90] fica abaixo do pill "Voltar ao portfólio" (z-100), que segue
 			    clicável por cima. */}
 			<div
