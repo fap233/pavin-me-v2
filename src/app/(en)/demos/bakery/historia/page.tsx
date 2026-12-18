@@ -83,7 +83,7 @@ export default function HistoriaPage() {
 					<div className="order-1 md:order-2 relative">
 						<div className="group relative z-10 h-[500px] w-full bg-stone-200 overflow-hidden rounded-t-[10rem] shadow-2xl">
 							<ProductImage
-								src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1000&q=80"
+								src="/demos/fotos/photo-1517433670267-08bbd4be890f-1280.webp"
 								alt="Padeira sovando a massa"
 								zoom={false}
 								className="w-full h-full hover:scale-105 transition-transform duration-700"
@@ -203,7 +203,7 @@ export default function HistoriaPage() {
 				<div className="max-w-6xl mx-auto grid md:grid-cols-[1fr_1.2fr] gap-12 items-center">
 					<div className="group relative h-[460px] bg-stone-200 overflow-hidden rounded-t-[8rem]">
 						<ProductImage
-							src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80"
+							src="/demos/fotos/photo-1509440159596-0249088772ff-800.webp"
 							alt="Helena Ravazi, padeira e fundadora"
 							className="w-full h-full"
 						/>

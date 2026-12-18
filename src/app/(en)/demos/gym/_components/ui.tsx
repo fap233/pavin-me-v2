@@ -151,6 +151,8 @@ export function PageHero({
 						src={photo}
 						alt=""
 						aria-hidden="true"
+						fetchPriority="high"
+						decoding="async"
 						className="w-full h-full object-cover opacity-25 grayscale"
 					/>
 					<div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/70 to-neutral-950/40" />

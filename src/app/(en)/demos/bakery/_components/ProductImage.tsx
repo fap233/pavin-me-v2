@@ -5,8 +5,8 @@ import { useState } from "react";
 /**
  * Foto de produto com degradê de fallback.
  *
- * As imagens vêm do Unsplash (a demo é estática, sem CDN próprio). Se uma delas
- * cair, o card não fica com o ícone de imagem quebrada: mostra um monograma
+ * As imagens são arquivos do próprio site (public/demos/fotos). Se uma delas
+ * falhar, o card não fica com o ícone de imagem quebrada: mostra um monograma
  * serifado sobre o creme da marca, que continua parecendo parte do design.
  */
 export function ProductImage({
@@ -14,11 +14,14 @@ export function ProductImage({
 	alt,
 	className = "",
 	zoom = true,
+	eager = false,
 }: {
 	src: string;
 	alt: string;
 	className?: string;
 	zoom?: boolean;
+	/** Foto da primeira dobra: carrega já, sem lazy. */
+	eager?: boolean;
 }) {
 	const [failed, setFailed] = useState(false);
 
@@ -41,7 +44,9 @@ export function ProductImage({
 		<img
 			src={src}
 			alt={alt}
-			loading="lazy"
+			loading={eager ? "eager" : "lazy"}
+			fetchPriority={eager ? "high" : "auto"}
+			decoding="async"
 			onError={() => setFailed(true)}
 			className={`object-cover ${
 				zoom

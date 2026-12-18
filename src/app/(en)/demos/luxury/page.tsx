@@ -8,7 +8,7 @@ import {
 	DESTAQUES_HOME,
 	PROPERTIES,
 	TIPO_OPTIONS,
-	unsplash,
+	fotoUrl,
 } from "./_data/properties";
 import { PropertyCard } from "./_components/property-card";
 import { EYEBROW, LINK_CTA, Regua, cx } from "./_components/ui";
@@ -61,8 +61,10 @@ export default function LuxuryPage() {
 			<section className="relative h-screen w-full overflow-hidden">
 				<div className="absolute inset-0">
 					<img
-						src={unsplash("photo-1600607687939-ce8a6c25118c", 2000)}
+						src={fotoUrl("photo-1600607687939-ce8a6c25118c", 2000)}
 						alt="Interior de luxo"
+						fetchPriority="high"
+						decoding="async"
 						className="w-full h-full object-cover"
 					/>
 					<div className="absolute inset-0 bg-black/20"></div>

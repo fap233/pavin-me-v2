@@ -12,8 +12,10 @@ export default function GymPage() {
 				<div className="absolute inset-0 z-0">
 					{/* eslint-disable-next-line @next/next/no-img-element */}
 					<img
-						src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+						src="/demos/fotos/photo-1534438327276-14e5300c3a48-1920.webp"
 						alt="Gym Background"
+						fetchPriority="high"
+						decoding="async"
 						className="w-full h-full object-cover opacity-40 grayscale"
 					/>
 					<div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/50 to-transparent"></div>
@@ -208,6 +210,8 @@ export default function GymPage() {
 									<img
 										src={coach.photo}
 										alt={coach.name}
+										loading="lazy"
+										decoding="async"
 										className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300"
 									/>
 								</div>

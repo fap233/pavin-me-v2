@@ -112,6 +112,8 @@ export default function ProgramaDetalhePage() {
 								<img
 									src={coach.photo}
 									alt={coach.name}
+									loading="lazy"
+									decoding="async"
 									className="w-full h-full object-cover grayscale"
 								/>
 							</div>

@@ -8,6 +8,14 @@ import {
 } from "lucide-react";
 import { FT, btnGhost, btnPrimary } from "./_components/lumina";
 
+/** Rostos fictícios da prova social: iniciais, sem foto de terceiro. */
+const AVATARES = [
+	{ iniciais: "AL", cor: "bg-blue-500" },
+	{ iniciais: "MR", cor: "bg-indigo-500" },
+	{ iniciais: "JS", cor: "bg-sky-500" },
+	{ iniciais: "CP", cor: "bg-violet-500" },
+];
+
 export default function FintechPage() {
 	return (
 		<>
@@ -43,13 +51,10 @@ export default function FintechPage() {
 								{[1, 2, 3, 4].map((i) => (
 									<div
 										key={i}
-										className="w-10 h-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden"
+										aria-hidden="true"
+										className={`w-10 h-10 rounded-full border-2 border-white flex items-center justify-center text-xs font-medium text-white ${AVATARES[i - 1].cor}`}
 									>
-										{/* eslint-disable-next-line @next/next/no-img-element */}
-										<img
-											src={`https://i.pravatar.cc/100?img=${i + 10}`}
-											alt="Cliente Lumina"
-										/>
+										{AVATARES[i - 1].iniciais}
 									</div>
 								))}
 							</div>

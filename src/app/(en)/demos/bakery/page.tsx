@@ -83,9 +83,10 @@ export default function BakeryPage() {
 						{/* Imagem Principal */}
 						<div className="group relative z-10 h-[500px] w-full bg-stone-200 overflow-hidden rounded-t-[10rem] rounded-b-none shadow-2xl">
 							<ProductImage
-								src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+								src="/demos/fotos/photo-1509440159596-0249088772ff-1280.webp"
 								alt="Pão artesanal"
 								zoom={false}
+								eager
 								className="w-full h-full hover:scale-105 transition-transform duration-700"
 							/>
 						</div>

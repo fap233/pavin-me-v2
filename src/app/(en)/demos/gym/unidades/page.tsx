@@ -21,7 +21,7 @@ export default function UnidadesPage() {
 					</>
 				}
 				description="Vila Madalena, Moema e Santo André. O plano Pro libera duas unidades; o Personal libera todas."
-				photo="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1600&q=80"
+				photo="/demos/fotos/photo-1534258936925-c58bed479fcb-1920.webp"
 			/>
 
 			<section className="py-20 px-6 bg-neutral-900">

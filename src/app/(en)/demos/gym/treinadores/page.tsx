@@ -30,7 +30,7 @@ export default function TreinadoresPage() {
 					</>
 				}
 				description="Seis coaches com registro no CREF, especialização de verdade e uma média de 11 anos corrigindo execução alheia."
-				photo="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1600&q=80"
+				photo="/demos/fotos/photo-1581009146145-b5ef050c2e1e-1920.webp"
 			/>
 
 			<section className="py-20 px-6 bg-neutral-900">
@@ -67,6 +67,8 @@ export default function TreinadoresPage() {
 										<img
 											src={coach.photo}
 											alt={coach.name}
+											loading="lazy"
+											decoding="async"
 											className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
 										/>
 										<div className="absolute top-0 left-0 bg-yellow-500 text-black text-[10px] font-black px-3 py-1 uppercase tracking-widest">
