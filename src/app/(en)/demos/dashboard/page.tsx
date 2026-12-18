@@ -131,7 +131,7 @@ export default function VisaoGeralPage() {
 		<>
 			<div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
 				<div>
-					<h1 className="text-2xl font-bold text-slate-800">Visão Geral</h1>
+					<h1 className="text-2xl font-semibold text-slate-800">Visão Geral</h1>
 					<p className="text-slate-500">
 						Bem-vindo de volta! Aqui está o resumo {resumoPeriodo}.
 					</p>

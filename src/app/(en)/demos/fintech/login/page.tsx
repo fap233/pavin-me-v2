@@ -77,7 +77,7 @@ export default function LoginPage() {
 						<ShieldCheck size={13} />
 						CONEXÃO SEGURA
 					</div>
-					<h1 className="text-5xl font-bold tracking-tight leading-[1.1] text-slate-900">
+					<h1 className="text-5xl font-semibold tracking-tight leading-[1.1] text-slate-900">
 						Bom te ver <br />
 						<span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
 							de novo.
@@ -110,7 +110,7 @@ export default function LoginPage() {
 						<form onSubmit={submitLogin} noValidate className="lumina-fade-up">
 							<div className="flex items-start justify-between gap-4">
 								<div>
-									<h2 className="text-2xl font-bold text-slate-900">Entrar</h2>
+									<h2 className="text-2xl font-semibold text-slate-900">Entrar</h2>
 									<p className="text-sm text-slate-500 mt-1">
 										Acesse sua conta Lumina.
 									</p>
@@ -227,7 +227,7 @@ export default function LoginPage() {
 
 					{mode === "recuperar" && (
 						<form onSubmit={submitRecover} noValidate className="lumina-fade-up">
-							<h2 className="text-2xl font-bold text-slate-900">
+							<h2 className="text-2xl font-semibold text-slate-900">
 								Recuperar senha
 							</h2>
 							<p className="text-sm text-slate-500 mt-1">
@@ -278,7 +278,7 @@ export default function LoginPage() {
 							<div className="w-16 h-16 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center">
 								<Check size={28} strokeWidth={3} />
 							</div>
-							<h2 className="mt-6 text-2xl font-bold text-slate-900">
+							<h2 className="mt-6 text-2xl font-semibold text-slate-900">
 								Link enviado
 							</h2>
 							<p className="mt-2 text-slate-500 text-sm max-w-xs mx-auto">

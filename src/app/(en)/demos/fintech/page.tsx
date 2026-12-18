@@ -22,12 +22,12 @@ export default function FintechPage() {
 			{/* Hero Section */}
 			<section className="pt-32 pb-20 px-6">
 				<div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
-					<div className="space-y-8">
+					<div className="space-y-8 min-w-0">
 						<div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-xs font-semibold text-blue-600">
 							<span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
 							NOVO: Cashback em Cripto
 						</div>
-						<h1 className="text-5xl sm:text-6xl font-bold tracking-tight leading-[1.1] text-slate-900">
+						<h1 className="text-5xl sm:text-6xl font-semibold tracking-tight leading-[1.1] text-slate-900">
 							O banco que <br />
 							<span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
 								amplia sua visão.
@@ -63,7 +63,7 @@ export default function FintechPage() {
 					</div>
 
 					{/* Visual Element: Cards 3D Effect */}
-					<div className="relative h-[500px] flex items-center justify-center perspective-1000">
+					<div className="relative h-[500px] min-w-0 flex items-center justify-center perspective-1000">
 						{/* Background Blob */}
 						<div className="absolute w-[400px] h-[400px] bg-blue-200/50 rounded-full blur-3xl -z-10 animate-pulse"></div>
 
@@ -104,7 +104,7 @@ export default function FintechPage() {
 						</Link>
 
 						{/* Floating Notification */}
-						<div className="absolute -bottom-8 -left-8 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-4 z-30 animate-bounce-slow">
+						<div className="absolute -bottom-8 left-0 sm:-left-8 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-4 z-30 animate-bounce-slow">
 							<div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600">
 								<ArrowUpRight size={20} />
 							</div>
@@ -123,7 +123,7 @@ export default function FintechPage() {
 			<section className="py-20 px-6 bg-white">
 				<div className="max-w-7xl mx-auto">
 					<div className="text-center max-w-2xl mx-auto mb-16">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							Tudo o que você precisa em um app
 						</h2>
 						<p className="text-slate-500">
@@ -219,7 +219,7 @@ export default function FintechPage() {
 					<div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-r from-blue-600 to-indigo-600 px-8 py-16 text-center text-white">
 						<div className="absolute -left-20 -top-20 w-[300px] h-[300px] bg-white/10 rounded-full blur-[80px]" />
 						<div className="relative z-10">
-							<h2 className="text-3xl sm:text-4xl font-bold mb-4">
+							<h2 className="text-3xl sm:text-4xl font-semibold mb-4">
 								Abra sua conta em 3 minutos
 							</h2>
 							<p className="text-blue-100 max-w-md mx-auto mb-8">

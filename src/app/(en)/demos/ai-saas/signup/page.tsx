@@ -116,7 +116,7 @@ export default function SignupPage() {
 						<Check size={28} className="text-purple-400" />
 					</div>
 
-					<h1 className="text-4xl font-bold tracking-tight mb-4">
+					<h1 className="text-4xl font-semibold tracking-tight mb-4">
 						Your workspace is{" "}
 						<span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
 							live
@@ -176,7 +176,7 @@ export default function SignupPage() {
 						Early access · 412 teams on the waitlist
 					</div>
 
-					<h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
+					<h1 className="text-4xl md:text-5xl font-semibold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
 						Start your{" "}
 						<span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
 							free trial

@@ -382,7 +382,7 @@ export default function PlaygroundPage() {
 							</span>
 							Sandbox · no API key needed
 						</div>
-						<h1 className="text-4xl md:text-5xl font-bold tracking-tight">
+						<h1 className="text-4xl md:text-5xl font-semibold tracking-tight">
 							Play<span className="text-purple-500">ground</span>
 						</h1>
 						<p className="text-slate-400 mt-2 max-w-xl">

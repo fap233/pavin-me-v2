@@ -31,7 +31,7 @@ export default function PlanosPage() {
 						<Sparkles size={13} />
 						PLANOS TRANSPARENTES
 					</div>
-					<h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-[1.1] text-slate-900">
+					<h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.1] text-slate-900">
 						Escolha o plano que{" "}
 						<span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
 							cresce com você.
@@ -92,7 +92,7 @@ export default function PlanosPage() {
 			<section className="py-20 px-6 bg-white">
 				<div className="max-w-5xl mx-auto">
 					<div className="text-center max-w-2xl mx-auto mb-12">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							Compare lado a lado
 						</h2>
 						<p className="text-slate-500">
@@ -176,7 +176,7 @@ export default function PlanosPage() {
 					<div className="absolute right-0 top-0 w-[300px] h-[300px] bg-blue-600/20 rounded-full blur-[80px]" />
 					<div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
 						<div className="max-w-md">
-							<h2 className="text-2xl sm:text-3xl font-bold mb-2">
+							<h2 className="text-2xl sm:text-3xl font-semibold mb-2">
 								Na dúvida, comece pelo Free.
 							</h2>
 							<p className="text-slate-400">

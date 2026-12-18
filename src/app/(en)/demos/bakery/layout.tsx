@@ -31,7 +31,7 @@ export default function BakeryLayout({
 		<CartProvider>
 			<style precedence="medium" href="farine-demo">{FARINE_CSS}</style>
 
-			<div className="farine min-h-screen bg-[#FDF8F5] text-stone-800 font-serif selection:bg-orange-200">
+			<div className="farine min-h-screen overflow-x-clip bg-[#FDF8F5] text-stone-800 font-serif selection:bg-orange-200">
 				<SiteNav />
 				<main>{children}</main>
 				<SiteFooter />

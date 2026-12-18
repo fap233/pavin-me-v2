@@ -98,7 +98,7 @@ export default function AppPage() {
 					<div className="flex flex-wrap items-end justify-between gap-4 mb-8">
 						<div>
 							<p className="text-sm text-slate-500">Segunda, 13 de julho</p>
-							<h1 className="text-3xl font-bold tracking-tight text-slate-900">
+							<h1 className="text-3xl font-semibold tracking-tight text-slate-900">
 								Olá, {ACCOUNT.holder.split(" ")[0]}.
 							</h1>
 						</div>
@@ -227,7 +227,7 @@ export default function AppPage() {
 					<div className="mt-6 rounded-[2rem] bg-white border border-slate-100 shadow-sm overflow-hidden">
 						<div className="p-6 sm:p-8 border-b border-slate-100 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
 							<div>
-								<h2 className="text-xl font-bold text-slate-900">Extrato</h2>
+								<h2 className="text-xl font-semibold text-slate-900">Extrato</h2>
 								<p className="text-sm text-slate-500 mt-0.5">
 									{visible.length}{" "}
 									{visible.length === 1 ? "lançamento" : "lançamentos"}
@@ -425,7 +425,7 @@ function Modal({
 			<div className="relative w-full max-w-md bg-white rounded-[2rem] border border-slate-100 shadow-2xl p-8 lumina-fade-up">
 				<div className="flex items-start justify-between gap-4 mb-6">
 					<div>
-						<h2 className="text-xl font-bold text-slate-900">{title}</h2>
+						<h2 className="text-xl font-semibold text-slate-900">{title}</h2>
 						<p className="text-sm text-slate-500 mt-0.5">{subtitle}</p>
 					</div>
 					<button

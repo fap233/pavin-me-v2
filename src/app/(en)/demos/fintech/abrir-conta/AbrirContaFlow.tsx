@@ -168,7 +168,7 @@ export default function AbrirContaFlow() {
 						<ShieldCheck size={13} />
 						ABERTURA 100% DIGITAL
 					</div>
-					<h1 className="mt-5 text-4xl font-bold tracking-tight text-slate-900">
+					<h1 className="mt-5 text-4xl font-semibold tracking-tight text-slate-900">
 						{step === 3 ? "Sua conta está aberta." : "Abra sua conta Lumina"}
 					</h1>
 					<p className="mt-3 text-slate-500">
@@ -231,7 +231,7 @@ export default function AbrirContaFlow() {
 						<div className="lumina-fade-up space-y-5">
 							<div className="flex items-start justify-between gap-4 mb-2">
 								<div>
-									<h2 className="text-xl font-bold text-slate-900">
+									<h2 className="text-xl font-semibold text-slate-900">
 										Seus dados
 									</h2>
 									<p className="text-sm text-slate-500 mt-1">
@@ -348,7 +348,7 @@ export default function AbrirContaFlow() {
 					{step === 1 && (
 						<div className="lumina-fade-up space-y-8">
 							<div>
-								<h2 className="text-xl font-bold text-slate-900">
+								<h2 className="text-xl font-semibold text-slate-900">
 									Escolha seu plano
 								</h2>
 								<p className="text-sm text-slate-500 mt-1">
@@ -434,7 +434,7 @@ export default function AbrirContaFlow() {
 
 							{/* Cartão */}
 							<div className="pt-2">
-								<h2 className="text-xl font-bold text-slate-900">
+								<h2 className="text-xl font-semibold text-slate-900">
 									Escolha a cor do cartão
 								</h2>
 								<p className="text-sm text-slate-500 mt-1 mb-6">
@@ -488,7 +488,7 @@ export default function AbrirContaFlow() {
 					{step === 2 && (
 						<div className="lumina-fade-up space-y-6">
 							<div>
-								<h2 className="text-xl font-bold text-slate-900">
+								<h2 className="text-xl font-semibold text-slate-900">
 									Confira antes de abrir
 								</h2>
 								<p className="text-sm text-slate-500 mt-1">
@@ -552,7 +552,7 @@ export default function AbrirContaFlow() {
 							<div className="w-16 h-16 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center">
 								<PartyPopper size={28} />
 							</div>
-							<h2 className="mt-6 text-2xl font-bold text-slate-900">
+							<h2 className="mt-6 text-2xl font-semibold text-slate-900">
 								Bem-vinda(o), {form.nome.split(" ")[0]}!
 							</h2>
 							<p className="mt-2 text-slate-500 max-w-sm mx-auto">

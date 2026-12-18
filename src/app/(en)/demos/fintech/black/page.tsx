@@ -98,7 +98,7 @@ export default function BlackPage() {
 									LUMINA BLACK
 								</div>
 
-								<h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-[1.1]">
+								<h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.1]">
 									O banco sai da <br />
 									<span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">
 										sua frente.
@@ -152,7 +152,7 @@ export default function BlackPage() {
 			<section className="py-20 px-6 bg-white">
 				<div className="max-w-7xl mx-auto">
 					<div className="text-center max-w-2xl mx-auto mb-16">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							O que vem junto
 						</h2>
 						<p className="text-slate-500">
@@ -183,7 +183,7 @@ export default function BlackPage() {
 			<section className="py-20 px-6">
 				<div className="max-w-5xl mx-auto">
 					<div className="text-center max-w-2xl mx-auto mb-12">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							Vale a pena subir do Plus?
 						</h2>
 						<p className="text-slate-500">
@@ -262,7 +262,7 @@ export default function BlackPage() {
 			<section className="py-20 px-6 bg-white">
 				<div className="max-w-3xl mx-auto">
 					<div className="text-center mb-12">
-						<h2 className="text-3xl font-bold text-slate-900 mb-4">
+						<h2 className="text-3xl font-semibold text-slate-900 mb-4">
 							Perguntas frequentes
 						</h2>
 						<p className="text-slate-500">

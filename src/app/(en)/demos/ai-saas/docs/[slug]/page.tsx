@@ -149,7 +149,7 @@ export default async function DocArticlePage({
 		<div className="grid xl:grid-cols-[1fr_200px] gap-10 min-w-0">
 			<article className="min-w-0">
 				<header className="pb-6 border-b border-white/5 mb-6">
-					<h1 className="text-3xl font-bold tracking-tight mb-2">
+					<h1 className="text-3xl font-semibold tracking-tight mb-2">
 						{page.title}
 					</h1>
 					<p className="text-slate-400">{page.description}</p>

@@ -20,7 +20,7 @@ export default function FintechLayout({
 	children: React.ReactNode;
 }) {
 	return (
-		<div className="min-h-screen bg-slate-50 text-slate-900 font-sans selection:bg-blue-100">
+		<div className="min-h-screen overflow-x-clip bg-slate-50 text-slate-900 font-sans selection:bg-blue-100">
 			<LuminaNav />
 			<main>{children}</main>
 			<LuminaFooter />

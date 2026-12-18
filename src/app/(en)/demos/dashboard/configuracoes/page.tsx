@@ -142,7 +142,7 @@ export default function ConfiguracoesPage() {
 	return (
 		<>
 			<div className="mb-8">
-				<h1 className="text-2xl font-bold text-slate-800">Configurações</h1>
+				<h1 className="text-2xl font-semibold text-slate-800">Configurações</h1>
 				<p className="text-slate-500">
 					Ajuste seu perfil, notificações, segurança e faturamento.
 				</p>
@@ -534,7 +534,7 @@ function Secao({
 	return (
 		<section className="space-y-4 border-b border-slate-100 pb-6 last:border-0 last:pb-0">
 			<div>
-				<h2 className="font-bold text-slate-800">{titulo}</h2>
+				<h2 className="font-semibold text-slate-800">{titulo}</h2>
 				<p className="text-sm text-slate-500">{descricao}</p>
 			</div>
 			{children}

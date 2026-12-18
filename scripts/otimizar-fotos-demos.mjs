@@ -33,7 +33,7 @@ for (const [id, ws] of [...need].sort()) {
 		const out = `public/demos/fotos/${id}-${w}.webp`;
 		const info = await sharp(path.join(orig, `${id}.jpg`))
 			.resize({ width: w, withoutEnlargement: true })
-			.webp({ quality: w >= 1920 ? 62 : w >= 1280 ? 66 : 72, effort: 5 })
+			.webp({ quality: w >= 1920 ? 58 : w >= 1280 ? 62 : w >= 800 ? 60 : 68, effort: 5 })
 			.toFile(out);
 		total += info.size;
 	}

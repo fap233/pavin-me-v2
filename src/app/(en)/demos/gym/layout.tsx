@@ -23,7 +23,7 @@ export default function GymLayout({
 	children: React.ReactNode;
 }) {
 	return (
-		<div className="min-h-screen bg-neutral-950 text-white font-sans selection:bg-yellow-500 selection:text-black">
+		<div className="min-h-screen overflow-x-clip bg-neutral-950 text-white font-sans selection:bg-yellow-500 selection:text-black">
 			<GymNav />
 			{children}
 			<GymFooter />

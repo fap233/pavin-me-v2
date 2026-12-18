@@ -58,7 +58,7 @@ export default function LuxuryPage() {
 	return (
 		<>
 			{/* Hero Section Imersiva */}
-			<section className="relative h-screen w-full overflow-hidden">
+			<section className="relative h-svh min-h-[560px] w-full overflow-hidden">
 				<div className="absolute inset-0">
 					<img
 						src={fotoUrl("photo-1600607687939-ce8a6c25118c", 2000)}
@@ -68,6 +68,8 @@ export default function LuxuryPage() {
 						className="w-full h-full object-cover"
 					/>
 					<div className="absolute inset-0 bg-black/20"></div>
+					{/* Véu no topo: garante contraste do nav branco sobre o teto claro da foto. */}
+					<div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-black/45 to-transparent pointer-events-none"></div>
 				</div>
 
 				<div className="relative h-full flex flex-col justify-center items-center text-center text-white px-4">

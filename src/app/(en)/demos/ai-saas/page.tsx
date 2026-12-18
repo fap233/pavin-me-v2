@@ -41,7 +41,7 @@ export default function AiSaasPage() {
 						NEXUS V2.0 is now live
 					</div>
 
-					<h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
+					<h1 className="text-5xl md:text-7xl font-semibold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
 						Automate your reality with <br />
 						<span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
 							Neural Intelligence
@@ -117,7 +117,7 @@ export default function AiSaasPage() {
 			<section className="py-20 px-6 border-y border-white/5">
 				<div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
 					<div>
-						<h2 className="text-3xl font-bold mb-6">Trusted by the innovators</h2>
+						<h2 className="text-3xl font-semibold mb-6">Trusted by the innovators</h2>
 						<div className="space-y-4">
 							{[
 								"99.9% Uptime Guarantee",
@@ -149,7 +149,7 @@ export default function AiSaasPage() {
 				<div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-pink-600/10 rounded-full blur-[100px] -z-10" />
 
 				<div className="max-w-3xl mx-auto text-center">
-					<h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
+					<h2 className="text-4xl md:text-5xl font-semibold tracking-tight mb-4">
 						Ship your first agent{" "}
 						<span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
 							tonight

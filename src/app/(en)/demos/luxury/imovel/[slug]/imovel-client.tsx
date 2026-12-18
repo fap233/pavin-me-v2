@@ -82,7 +82,7 @@ export function ImovelClient({ imovel }: { imovel: Property }) {
 					/>
 				))}
 				<div className="absolute inset-0 bg-black/15 pointer-events-none" />
-				{/* Véu no topo: o nav usa mix-blend-difference e some contra céu
+				{/* Véu no topo: o nav branco some contra céu
 				    claro. Escurecer a faixa de trás devolve o contraste sem
 				    inventar cor nenhuma. */}
 				<div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-black/45 to-transparent pointer-events-none" />

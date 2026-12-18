@@ -250,7 +250,7 @@ export function Drawer({
 			>
 				<header className="flex items-start justify-between gap-4 border-b border-slate-200 px-6 py-5">
 					<div className="min-w-0">
-						<h2 className="truncate text-lg font-bold text-slate-800">
+						<h2 className="truncate text-lg font-semibold text-slate-800">
 							{titulo}
 						</h2>
 						{subtitulo && (
